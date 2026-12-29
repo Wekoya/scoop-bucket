@@ -1,16 +1,16 @@
 {
-  "version": "0.1.24",
+  "version": "0.1.25",
   "description": "AI pair programming, built and priced for African developers",
   "homepage": "https://wekoya.tech",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Wekoya/wekoya-releases/releases/download/v0.1.24/wekoya-code-windows-x64.zip",
-      "hash": "af0196d3787887845fac18cd5ba0ba9663f5b582a9113c867ab5f3f1d733b4f9"
+      "url": "https://github.com/Wekoya/wekoya-releases/releases/download/v0.1.25/wekoya-code-windows-x64.zip",
+      "hash": "8e29ec368a13d78ec8e41ee71cd3bee574da07e50ad5f304da00934fb6b23522"
     },
     "arm64": {
-      "url": "https://github.com/Wekoya/wekoya-releases/releases/download/v0.1.24/wekoya-code-windows-arm64.zip",
-      "hash": "e37a70f9460e7ecb4dbdc46abd597b1cfe52c6df602d3be3d1622da4fbca8b37"
+      "url": "https://github.com/Wekoya/wekoya-releases/releases/download/v0.1.25/wekoya-code-windows-arm64.zip",
+      "hash": "b738ced04ac69a386f7ca8a7b0513d483610734dd1fd4f906e9d3bd882dee8fc"
     }
   },
   "bin": "wekoya.exe",
